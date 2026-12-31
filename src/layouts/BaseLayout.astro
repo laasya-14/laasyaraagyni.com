@@ -107,10 +107,7 @@ const isCurrent = (href: string) =>
         <slot />
       </main>
 
-      <footer>
-        <span>&copy; {new Date().getFullYear()} Laasya</span>
-        {site.footer && <span>{site.footer}</span>}
-      </footer>
+      <footer>&copy; {new Date().getFullYear()} Laasya</footer>
     </div>
 
     <script>

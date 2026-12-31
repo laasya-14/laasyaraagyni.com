@@ -44,9 +44,17 @@ a {
 }
 
 .page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
   max-width: 1300px;
   margin: 0 auto;
-  padding: 40px 55px 70px;
+  padding: 40px 55px 32px;
+}
+
+main {
+  flex: 1 0 auto;
 }
 
 /* ---------- HEADER ---------- */
@@ -365,10 +373,6 @@ h1 {
   max-width: 900px;
 }
 
-.entry {
-  border-bottom: 1px solid var(--line);
-}
-
 .entry a,
 .entry > div {
   display: flex;
@@ -445,21 +449,23 @@ h1 {
 /* ---------- FOOTER ---------- */
 
 footer {
-  margin-top: 120px;
+  margin-top: 72px;
   padding-top: 25px;
   border-top: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
   font-size: 11px;
   color: var(--muted);
   letter-spacing: 0.08em;
+}
+
+main:has(.page-head) + footer {
+  max-width: 900px;
 }
 
 /* ---------- MOBILE ---------- */
 
 @media (max-width: 800px) {
   .page {
-    padding: 28px 25px 50px;
+    padding: 28px 25px 28px;
   }
 
   header {
@@ -526,7 +532,6 @@ footer {
   }
 
   footer {
-    flex-direction: column;
-    gap: 10px;
+    margin-top: 48px;
   }
 }

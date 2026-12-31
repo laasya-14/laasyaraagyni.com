@@ -35,7 +35,6 @@ const site = defineCollection({
     x: z.string().url(),
     linkedin: z.string().url(),
     description: text,
-    footer: text.nullish(),
     goatcounter: z.string().nullish(),
   }),
 });

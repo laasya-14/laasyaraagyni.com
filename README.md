@@ -23,7 +23,7 @@ anything in `src/` to change what the site says.
 | `content/books/*.md` | Optional pages about individual books, one file each |
 | `content/blog/*.md` | Blog posts, one file each |
 | `content/templates/` | Copy-ready examples of a book page and a blog post. Never on the site |
-| `content/site.md` | X and LinkedIn links, footer line, search description, visit counting |
+| `content/site.md` | X and LinkedIn links, search description, visit counting |
 
 Each file has settings between two `---` lines at the top, and (for the home
 page and blog posts) normal Markdown writing below them. Lines starting with `#`
