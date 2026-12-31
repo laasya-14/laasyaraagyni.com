@@ -6,19 +6,19 @@
 intro: What I'm reading, and what stayed with me after.
 
 reading:
-  - title: The Worlds I see
-    author: Dr. Fei Fei Li
-    
+  - title: Poor Charlie's Almanac
+    author: Charles T. Munger
+
+finished:
+  - title: The Worlds I See
+    author: Dr. Fei-Fei Li
+
   - title: The Thinking Machine
     author: Stephen Witt
-    
+
   - title: The Google Story
     author: David Vise
 
-finished:
-  # - title: Book title
-  #   author: Author name
-  #   year: 2026
   - title: The Vegetarian
     author: Han Kang
 ---
