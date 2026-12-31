@@ -9,6 +9,9 @@ reading:
   - title: Poor Charlie's Almanac
     author: Charles T. Munger
 
+  - title: Dune Messiah
+    author: Frank Herbert
+
 finished:
   - title: The Worlds I See
     author: Dr. Fei-Fei Li
