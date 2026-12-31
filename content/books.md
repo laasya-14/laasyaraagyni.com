@@ -12,6 +12,14 @@ reading:
   - title: Dune Messiah
     author: Frank Herbert
 
+  - title: Story of Your Life
+    author: Ted Chiang
+    format: Short story
+
+  - title: Understand
+    author: Ted Chiang
+    format: Short story
+
 finished:
   - title: The Worlds I See
     author: Dr. Fei-Fei Li

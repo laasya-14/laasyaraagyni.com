@@ -25,6 +25,7 @@ const list = <T extends z.ZodTypeAny>(item: T) =>
 const book = z.object({
   title: text,
   author: text,
+  format: text.optional(),
   year: z.coerce.string().optional(),
 });
 
