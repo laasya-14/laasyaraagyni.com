@@ -9,7 +9,7 @@ I bought a domain, which is the internet's version of buying a nice notebook: th
 hard part isn't the notebook.
 
 So this is a placeholder with a purpose: it shows what a note looks like here.
-The formatting you'd expect works: *italics*, **bold**, [links](https://x.com/shreK567538),
+The formatting you'd expect works: *italics*, **bold**, [links](https://x.com/laasyaraagyni),
 and lists.
 
 - Adding a note means adding one file

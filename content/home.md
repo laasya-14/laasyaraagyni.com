@@ -23,5 +23,5 @@ Otherwise, I'm usually reading with a cup of coffee.
 Currently reading *Poor Charlie's Almanac* by Charles T. Munger. More on the [books](/books) page.
 
 Feel free to say hello on [LinkedIn](https://in.linkedin.com/in/laasya-raagyni),
-or on [X](https://x.com/shreK567538), where I post my views, random musings,
+or on [X](https://x.com/laasyaraagyni), where I post my views, random musings,
 and anything I find interesting.
