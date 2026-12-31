@@ -13,9 +13,6 @@ finished:
   - title: The Worlds I See
     author: Dr. Fei-Fei Li
 
-  - title: The Thinking Machine
-    author: Stephen Witt
-
   - title: The Google Story
     author: David Vise
 
