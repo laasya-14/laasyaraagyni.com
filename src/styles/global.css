@@ -201,35 +201,52 @@ h1 {
   min-width: 0;
 }
 
-/* <picture> is the flex item, so it needs the sizing, otherwise it takes
-   the image's intrinsic width and overflows on narrow screens. */
-.portrait-container picture {
-  display: block;
+.portrait-light,
+.portrait-dark {
   width: min(100%, 600px);
 }
 
-/* The source scan is already flattened to transparent line art,
-   so no blend mode or grayscale filter is needed here. */
-.portrait {
+.portrait-light img {
   width: 100%;
+}
+
+.portrait {
+  display: block;
   height: auto;
   max-height: 640px;
   object-fit: contain;
-  opacity: 1;
-  transition:
-    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
-    opacity 0.4s ease;
 }
 
-:root[data-theme="dark"] .portrait {
-  background: #f7f6f2;
-  border-radius: 50%;
-  padding: 7% 9%;
+.portrait-dark,
+:root[data-theme="dark"] .portrait-light {
+  display: none;
 }
 
-.portrait:hover {
-  transform: translateY(-8px) rotate(0.4deg);
-  opacity: 1;
+:root[data-theme="dark"] .portrait-dark {
+  display: block;
+  mix-blend-mode: screen;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portrait {
+    animation: reveal-portrait 0.85s ease-out;
+    transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .portrait:hover {
+    transform: translateY(-8px) rotate(0.4deg);
+  }
+
+  @keyframes reveal-portrait {
+    from {
+      opacity: 0;
+      translate: 0 12px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
 }
 
 /* ---------- SECTIONS ---------- */

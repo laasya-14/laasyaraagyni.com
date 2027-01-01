@@ -20,7 +20,7 @@ const page = home.data;
     </div>
 
     <div class="portrait-container">
-      <picture>
+      <picture class="portrait-light">
         <source srcset="/portrait.webp" type="image/webp" />
         <img
           src="/portrait.png"
@@ -28,9 +28,15 @@ const page = home.data;
           class="portrait"
           width="1086"
           height="1448"
-          data-animate
         />
       </picture>
+      <img
+        src="/portrait-dark.webp"
+        alt="White pencil sketch of a girl seen from behind, her hair in a loose bun"
+        class="portrait portrait-dark"
+        width="1086"
+        height="1448"
+      />
     </div>
   </section>
 

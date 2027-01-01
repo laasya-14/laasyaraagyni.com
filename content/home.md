@@ -11,7 +11,7 @@ portrait_alt: A pencil drawing of a girl, made by Laasya
 section_label: A little more
 
 # The small grey italic line at the very end. Delete the line to remove it.
-ps: P.S. I drew this picture on the side back in school. I'd like to find my way back to it sometime.
+ps: P.S. I drew the light-mode portrait back in school. I'd like to find my way back to it sometime.
 ---
 
 I'm a software developer by profession, with a soft spot for science and astronomy.
