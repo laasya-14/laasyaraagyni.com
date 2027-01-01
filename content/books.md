@@ -13,12 +13,6 @@ reading:
     author: Frank Herbert
 
 finished:
-  - title: The 5 Types of Wealth
-    author: Sahil Bloom
-
-  - title: The Almanack of Naval Ravikant
-    author: Eric Jorgenson
-
   - title: Story of Your Life
     author: Ted Chiang
     format: Short story
@@ -29,6 +23,12 @@ finished:
 
   - title: The Worlds I See
     author: Dr. Fei-Fei Li
+
+  - title: The 5 Types of Wealth
+    author: Sahil Bloom
+
+  - title: The Almanack of Naval Ravikant
+    author: Eric Jorgenson
 
   - title: The Google Story
     author: David Vise
