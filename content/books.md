@@ -3,7 +3,7 @@
 # (and optionally "year:"), indented exactly like the examples.
 # To finish a book, move its lines from "reading" down to "finished".
 
-intro: What I'm reading, and what stayed with me after.
+intro: What I'm reading now and some of my recent reads.
 
 reading:
   - title: Poor Charlie's Almanac
