@@ -14,6 +14,7 @@
   --reading: "Source Serif 4", Georgia, serif;
 
   --hero-indent: 100px;
+  --section-width: 900px;
 }
 
 /* Dark theme, switched on by the moon button (BaseLayout sets data-theme). */
@@ -235,7 +236,7 @@ h1 {
 
 .section {
   margin-top: 40px;
-  max-width: 900px;
+  max-width: var(--section-width);
 }
 
 .section-label {
@@ -248,6 +249,7 @@ h1 {
 
 .rule {
   width: 100%;
+  max-width: var(--section-width);
   height: 1px;
   background: var(--line);
   margin-bottom: 40px;
@@ -370,7 +372,7 @@ h1 {
   list-style: none;
   margin: 0;
   padding: 0;
-  max-width: 900px;
+  max-width: var(--section-width);
 }
 
 .entry a,
@@ -449,6 +451,7 @@ h1 {
 /* ---------- FOOTER ---------- */
 
 footer {
+  max-width: var(--section-width);
   margin-top: 72px;
   padding-top: 25px;
   border-top: 1px solid var(--line);
@@ -457,8 +460,9 @@ footer {
   letter-spacing: 0.08em;
 }
 
-main:has(.page-head) + footer {
-  max-width: 900px;
+main:has(.about) + footer {
+  margin-left: var(--hero-indent);
+  max-width: calc(var(--section-width) - var(--hero-indent));
 }
 
 /* ---------- MOBILE ---------- */
@@ -485,9 +489,8 @@ main:has(.page-head) + footer {
     gap: 30px;
   }
 
-  .hero-text,
-  .about {
-    padding-left: 0;
+  :root {
+    --hero-indent: 0px;
   }
 
   .portrait-container {
