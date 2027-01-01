@@ -225,6 +225,7 @@ h1 {
 :root[data-theme="dark"] .portrait-dark {
   display: block;
   mix-blend-mode: lighten;
+  filter: brightness(1.45);
 }
 
 @media (prefers-reduced-motion: no-preference) {
