@@ -121,7 +121,6 @@ header {
 }
 
 .home-link {
-  color: var(--text);
   margin-left: -6px;
 }
 
@@ -131,7 +130,7 @@ header {
   background: var(--tint);
 }
 
-.theme-toggle svg {
+.brand svg {
   width: 17px;
   height: 17px;
 }
