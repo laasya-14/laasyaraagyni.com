@@ -74,12 +74,6 @@ header {
   gap: 14px;
 }
 
-.logo {
-  font-family: var(--display);
-  font-size: 24px;
-  letter-spacing: 0.18em;
-}
-
 .header-right {
   display: flex;
   align-items: center;
@@ -114,8 +108,7 @@ header {
   background: var(--line);
 }
 
-/* Sun/moon button beside the logo. Both icons are in the page; the theme
-   decides which one shows. */
+.home-link,
 .theme-toggle {
   display: inline-flex;
   padding: 6px;
@@ -125,11 +118,14 @@ header {
   color: var(--muted);
   cursor: pointer;
   transition: color 0.2s ease, background-color 0.2s ease;
-  /* Flex centring lines it up with LAASYA's text box, which includes room
-     for descenders below the letters; this lifts it to the capitals' middle. */
-  transform: translateY(-2.5px);
 }
 
+.home-link {
+  color: var(--text);
+  margin-left: -6px;
+}
+
+.home-link:hover,
 .theme-toggle:hover {
   color: var(--text);
   background: var(--tint);
