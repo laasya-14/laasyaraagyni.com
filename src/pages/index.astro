@@ -1,6 +1,7 @@
 ---
 // The words on this page come from content/home.md.
 import { getEntry, render } from 'astro:content';
+import DarkPortrait from '../components/DarkPortrait.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const home = await getEntry('home', 'home');
@@ -30,13 +31,7 @@ const page = home.data;
           height="1448"
         />
       </picture>
-      <img
-        src="/portrait-dark-soft.webp?v=2"
-        alt="Soft pencil sketch of a girl seen from behind, her hair in a loose bun"
-        class="portrait portrait-dark"
-        width="1086"
-        height="1448"
-      />
+      <DarkPortrait />
     </div>
   </section>
 
